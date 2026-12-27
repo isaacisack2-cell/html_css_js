@@ -21,6 +21,6 @@ fs.appendFile("message.txt","\nadded contents",(err)=>{
 
 //raname a file
 fs.rename("message.txt","ujumbe.txt",(err)=>{
-    if(err) throw err;
+    if(err) throw err;                      
     console.log("file renamed");
 })
